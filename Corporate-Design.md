@@ -20,3 +20,6 @@ A3A18F - Sand
 
 F68223 - Orange
 
+## Fonts 
+
+Nunito Sans 
