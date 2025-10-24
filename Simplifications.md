@@ -2,7 +2,7 @@ We hereby agree on a number of simplifications with regard to implementation in 
 
 ## Form Elements 
 
-The following form elements are defined as MUST:
+### The following form elements are defined as MUST:
 * Text field (text box)
 
 * Dropdown
