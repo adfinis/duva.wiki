@@ -1,6 +1,8 @@
 We hereby agree on a number of simplifications with regard to implementation in order to avoid unnecessary implementation costs.
 
-## The following form elements are defined as MUST:
+## Form Elements 
+
+The following form elements are defined as MUST:
 * Text field (text box)
 
 * Dropdown
